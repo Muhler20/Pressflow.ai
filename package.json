@@ -1,6 +1,6 @@
 {
-  "name": "saas-boilerplate",
-  "author": "Ixartz (https://github.com/ixartz)",
+  "name": "pressflow-ai",
+  "author": "PressFlow AI",
   "engines": {
     "node": ">=24"
   },

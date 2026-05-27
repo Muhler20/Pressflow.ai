@@ -9,6 +9,11 @@ import '@/styles/global.css';
 export const metadata: Metadata = {
   icons: [
     {
+      rel: 'icon',
+      type: 'image/svg+xml',
+      url: '/favicon.svg',
+    },
+    {
       rel: 'apple-touch-icon',
       url: '/apple-touch-icon.png',
     },

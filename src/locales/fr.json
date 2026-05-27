@@ -1,122 +1,126 @@
 {
   "Index": {
-    "meta_title": "SaaS Template - Le template SaaS parfait pour construire et mettre à l'échelle votre entreprise en toute simplicité.",
-    "meta_description": "Un template gratuit et open-source de landing page pour votre entreprise SaaS, construit avec React, TypeScript, Shadcn UI et Tailwind CSS."
+    "meta_title": "PressFlow AI — Prise en charge et devis IA pour imprimeries",
+    "meta_description": "Simplifiez la prise en charge client, générez des devis précis et gérez vos travaux d'impression avec PressFlow AI — la plateforme intelligente conçue pour les imprimeries modernes."
   },
   "Navbar": {
     "sign_in": "Se connecter",
-    "sign_up": "S'inscrire",
-    "product": "Produit",
+    "sign_up": "Commencer",
+    "product": "Plateforme",
     "pricing": "Tarifs",
-    "docs": "Docs",
-    "blog": "Blog",
+    "docs": "Workflow",
+    "blog": "Clients",
     "about": "À propos"
   },
   "LocaleSwitcher": {
     "button_label": "Changer de langue"
   },
+  "DemoBanner": {
+    "message": "PressFlow AI — Prise en charge et devis IA pour imprimeries.",
+    "cta": "Commencer gratuitement"
+  },
   "Hero": {
-    "follow_twitter": "Suivez @Ixartz sur Twitter",
-    "title": "Le parfait <important>SaaS template</important> pour construire et mettre à l'échelle votre entreprise en toute simplicité.",
-    "description": "Un template gratuit et open-source de landing page pour votre entreprise SaaS, construit avec React, TypeScript, Shadcn UI et Tailwind CSS.",
-    "primary_button": "Obtenir Next.js SaaS Starter Kit",
-    "secondary_button": "Mettez une étoile sur GitHub"
+    "follow_twitter": "Conçu pour les imprimeries",
+    "title": "<important>Prise en charge et devis</important> propulsés par l'IA pour les imprimeries modernes.",
+    "description": "PressFlow AI aide les imprimeries à capturer les demandes clients, générer des devis précis plus rapidement et faire avancer chaque travail — de la première demande à la livraison finale.",
+    "primary_button": "Essai gratuit",
+    "secondary_button": "Voir comment ça marche"
   },
   "Features": {
-    "section_subtitle": "Fonctionnalités",
-    "section_title": "Débloquer le plein potentiel du SaaS Template",
-    "section_description": "Un template gratuit et open-source de landing page pour votre entreprise SaaS, construit avec React, TypeScript, Shadcn UI et Tailwind CSS.",
-    "feature1_title": "Node.js",
-    "feature2_title": "React",
-    "feature3_title": "Tailwind CSS",
-    "feature4_title": "TypeScript",
-    "feature5_title": "Shadcn UI",
-    "feature6_title": "ESLint",
-    "feature_description": "Un template gratuit et open-source de landing page pour votre entreprise SaaS, construit avec React, TypeScript, Shadcn UI et Tailwind CSS."
+    "section_subtitle": "Plateforme",
+    "section_title": "Tout ce dont votre imprimerie a besoin pour deviser plus vite",
+    "section_description": "De la prise en charge client au suivi des travaux, PressFlow AI apporte l'automatisation intelligente aux workflows qui comptent le plus.",
+    "feature1_title": "Prise en charge IA",
+    "feature2_title": "Devis intelligents",
+    "feature3_title": "Suivi des travaux",
+    "feature4_title": "Espaces d'équipe",
+    "feature5_title": "Multi-sites",
+    "feature6_title": "Mode sombre",
+    "feature_description": "Des outils conçus pour aider votre équipe à répondre plus vite, deviser avec confiance et tenir chaque promesse."
   },
   "Pricing": {
     "section_subtitle": "Tarifs",
-    "section_title": "Débloquer le plein potentiel du SaaS Template",
-    "section_description": "Un template gratuit et open-source de landing page pour votre entreprise SaaS, construit avec React, TypeScript, Shadcn UI et Tailwind CSS.",
+    "section_title": "Des offres qui évoluent avec votre imprimerie",
+    "section_description": "Commencez gratuitement et évoluez avec votre équipe. Chaque offre inclut les workflows essentiels de prise en charge et de devis.",
     "button_text": "Commencer"
   },
   "PricingPlans": {
-    "free_plan_name": "Gratuit",
-    "premium_plan_name": "Premium",
+    "free_plan_name": "Starter",
+    "premium_plan_name": "Professionnel",
     "enterprise_plan_name": "Enterprise"
   },
   "PricingCard": {
-    "free_plan_description": "Pour les particuliers",
-    "premium_plan_description": "Pour les petites équipes",
-    "enterprise_plan_description": "Pour les leaders du secteur",
+    "free_plan_description": "Pour les indépendants",
+    "premium_plan_description": "Pour les équipes en croissance",
+    "enterprise_plan_description": "Pour les imprimeries multi-sites",
     "plan_price": "${price}",
     "plan_interval_month": "/ mois",
     "plan_interval_year": "/ an"
   },
   "PricingFeatures": {
     "feature_team_member": "Jusqu'à {number} membres",
-    "feature_website": "Jusqu'à {number} sites web",
+    "feature_website": "Jusqu'à {number} travaux actifs",
     "feature_storage": "{number} Go de stockage",
     "feature_transfer": "{number} To de transfert",
-    "feature_email_support": "Support par email"
+    "feature_email_support": "Support email prioritaire"
   },
   "SponsorLogos": {
-    "sponsored_by": "Sponsorisé par",
+    "sponsored_by": "Propulsé par",
     "clerk_logo": "Logo Clerk",
     "sentry_logo": "Logo Sentry",
     "crowdin_logo": "Logo Crowdin",
     "arcjet_logo": "Logo Arcjet",
     "coderabbit_logo": "Logo CodeRabbit",
-    "nextjs_boilerplate_logo": "Logo Next.js SaaS Boilerplate"
+    "nextjs_boilerplate_logo": "Logo PressFlow AI"
   },
   "FAQ": {
-    "question": "Lorem ipsum dolor sit amet, consectetur adipiscing elit?",
-    "answer": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam aliquam enim dui, id consequat turpis ullamcorper ac. Mauris id quam dolor. Nullam eu egestas turpis. Proin risus elit, sollicitudin in mi a, accumsan euismod turpis. In euismod mi sed diam tristique hendrerit."
+    "question": "Comment PressFlow AI gère-t-il la prise en charge client ?",
+    "answer": "PressFlow AI capture les demandes clients via des formulaires structurés et une analyse assistée par IA, pour que votre équipe passe moins de temps en allers-retours et plus de temps à produire un excellent travail."
   },
   "CTA": {
-    "title": "Vous êtes prêt?",
-    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-    "button_text": "Obtenir Next.js SaaS Starter Kit"
+    "title": "Prêt à moderniser votre imprimerie ?",
+    "description": "Rejoignez les imprimeries qui utilisent PressFlow AI pour deviser plus vite, réduire les erreurs et offrir une expérience client premium.",
+    "button_text": "Commencer gratuitement"
   },
   "Footer": {
-    "product": "Produit",
-    "docs": "Docs",
-    "blog": "Blog",
-    "community": "Communauté",
-    "company": "Entreprise",
+    "product": "Plateforme",
+    "docs": "Workflow",
+    "blog": "Ressources",
+    "community": "Support",
+    "company": "À propos",
     "terms_of_service": "Conditions d'utilisation",
     "privacy_policy": "Politique de confidentialité",
-    "footer_text": "© {year} {name}. Fait avec <author></author>."
+    "footer_text": "© {year} {name}. Tous droits réservés."
   },
   "SignIn": {
-    "meta_title": "Se connecter",
-    "meta_description": "Connectez-vous à votre compte avec facilité."
+    "meta_title": "Se connecter — PressFlow AI",
+    "meta_description": "Connectez-vous à votre compte PressFlow AI pour gérer la prise en charge, les devis et les travaux d'impression."
   },
   "SignUp": {
-    "meta_title": "S'inscrire",
-    "meta_description": "Créez un compte sans effort grâce à notre processus d'inscription intuitif."
+    "meta_title": "Commencer — PressFlow AI",
+    "meta_description": "Créez votre compte PressFlow AI et commencez à simplifier la prise en charge et les devis pour votre imprimerie."
   },
   "DashboardLayout": {
-    "meta_title": "Tableau de bord du SaaS Template",
-    "meta_description": "Un template gratuit et open-source de landing page pour votre entreprise SaaS, construit avec Next.js, TypeScript, Shadcn UI et Tailwind CSS.",
-    "home": "Accueil",
-    "members": "Membres",
+    "meta_title": "Tableau de bord PressFlow AI",
+    "meta_description": "Gérez la prise en charge, les devis et les travaux d'impression depuis votre tableau de bord PressFlow AI.",
+    "home": "Aperçu",
+    "members": "Équipe",
     "settings": "Réglages"
   },
   "DashboardIndexPage": {
-    "title_bar": "Tableau de bord",
-    "title_bar_description": "Bienvenue sur votre tableau de bord",
-    "message_state_title": "Commençons",
-    "message_state_description": "Personnalisez cette page en modifiant le fichier dans <code>dashboard/page.tsx</code>.",
-    "message_state_alternative": "Besoin de fonctionnalités avancées ? Next.js 16 & React 19, Multi-tenancy & Équipes, Rôles & Permissions, Shadcn UI,\nTypesafety de bout en bout avec oRPC, Paiement Stripe, Mode clair / sombre. Essayez <url></url>.",
-    "max_message": "Ou, besoin d'une stack d'auth auto-hébergée (Better Auth) ? Essayez <url></url>."
+    "title_bar": "Aperçu",
+    "title_bar_description": "Votre centre de commande imprimerie",
+    "message_state_title": "Bienvenue sur PressFlow AI",
+    "message_state_description": "Votre tableau de bord est prêt. Les workflows de prise en charge et de devis apparaîtront ici au fur et à mesure de la configuration de votre imprimerie.",
+    "message_state_alternative": "PressFlow AI aide votre équipe à capturer les demandes clients, générer des devis et suivre les travaux — le tout en un seul endroit.",
+    "max_message": "Configurez les paramètres de votre organisation pour inviter des membres et personnaliser votre espace de travail."
   },
   "UserProfilePage": {
     "title_bar": "Profil utilisateur",
-    "title_bar_description": "Afficher et gérer votre profil utilisateur"
+    "title_bar_description": "Afficher et gérer les paramètres de votre compte"
   },
   "OrganizationProfilePage": {
-    "title_bar": "Gestion de l’organisation",
-    "title_bar_description": "Gérer votre organisation"
+    "title_bar": "Paramètres imprimerie",
+    "title_bar_description": "Gérer votre organisation d'imprimerie"
   }
 }

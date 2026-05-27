@@ -1,23 +1,41 @@
-import { AppConfig } from '@/utils/AppConfig';
-
 export const Logo = (props: {
   isTextHidden?: boolean;
 }) => (
-  <div className="flex items-center text-xl font-semibold">
+  <div className="flex items-center gap-2 text-xl font-semibold">
     <svg
-      className="mr-1 size-8 stroke-current stroke-2"
+      className="size-8 shrink-0"
       xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 24 24"
+      viewBox="0 0 32 32"
       fill="none"
-      strokeLinecap="round"
-      strokeLinejoin="round"
+      aria-hidden="true"
     >
-      <path d="M0 0h24v24H0z" stroke="none" />
-      <rect x="3" y="12" width="6" height="8" rx="1" />
-      <rect x="9" y="8" width="6" height="12" rx="1" />
-      <rect x="15" y="4" width="6" height="16" rx="1" />
-      <path d="M4 20h14" />
+      <rect width="32" height="32" rx="8" className="fill-primary/10" />
+      <path
+        d="M9 22V10h5.5c2.5 0 4 1.4 4 3.5S17 17 14.5 17H12v5H9z"
+        className="fill-primary"
+      />
+      <path
+        d="M12 14.5h2.2c1 0 1.5-.5 1.5-1.2s-.5-1.3-1.5-1.3H12v2.5z"
+        className="fill-primary-foreground"
+      />
+      <path
+        d="M19 22l6-12h3l-6 12h-3z"
+        className="fill-primary"
+        opacity="0.85"
+      />
     </svg>
-    {!props.isTextHidden && AppConfig.name}
+    {!props.isTextHidden && (
+      <span>
+        PressFlow
+        {' '}
+        <span className="
+          bg-linear-to-r from-indigo-500 via-purple-500 to-pink-500 bg-clip-text
+          text-transparent
+        "
+        >
+          AI
+        </span>
+      </span>
+    )}
   </div>
 );
